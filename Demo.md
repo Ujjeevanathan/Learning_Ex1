@@ -1,1 +1,3 @@
-This is a repo for github testing.
+This is a repo for Github testing.
+
+This is also for learning purpose.
